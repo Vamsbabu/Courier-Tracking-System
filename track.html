@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courier Tracking System - Track</title>
+    <!-- Link to external CSS file for styling -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Main container for centering the tracking form -->
+    <div class="container">
+        <h1>Track Your Courier</h1>
+        <!-- Tracking form with courier ID input -->
+        <form id="trackForm">
+            <label for="courierId">Courier ID:</label>
+            <input type="text" id="courierId" name="courierId" required>
+            
+            <button type="submit">Track</button>
+        </form>
+        <!-- Div to display the courier status after tracking -->
+        <div id="statusDisplay"></div>
+    </div>
+    <!-- Link to external JavaScript file for tracking logic -->
+    <script src="js/track.js"></script>
+</body>
+</html>
